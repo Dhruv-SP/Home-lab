@@ -4,7 +4,7 @@
 
 This repository documents the methodology and architecture I used to transform an aging laptop into a high-performance HomeLab. By leveraging Linux, Docker, and Cloudflare Zero Trust, I created a secure environment to host applications to the open internet without exposing my home IP or opening router ports.
 
-![Port mapping](image/Screenshot 2026-01-20 100126.png)
+![Port mapping](image/port_mapping.png)
 
 ## The Tech Stack
 ### Hardware
